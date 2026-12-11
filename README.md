@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/S-kavinkumar/LC-Problems/tree/master/0006-zigzag-conversion) |
 | [1528-shuffle-string](https://github.com/S-kavinkumar/LC-Problems/tree/master/1528-shuffle-string) |
 | [1816-truncate-sentence](https://github.com/S-kavinkumar/LC-Problems/tree/master/1816-truncate-sentence) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/S-kavinkumar/LC-Problems/tree/master/2710-remove-trailing-zeros-from-a-string) |
